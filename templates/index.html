@@ -1,0 +1,36 @@
+--- START OF FILE templates/index.html ---
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Landing Page с Коллтрекингом</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; padding: 0; background: #f4f4f9; }
+        header { background: #333; color: white; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+        .phone { color: white; text-decoration: none; font-size: 24px; font-weight: bold; }
+        .content { padding: 50px; text-align: center; }
+        .card { background: white; padding: 40px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); display: inline-block; }
+    </style>
+    <!-- Подключаем наш скрипт -->
+    <script src="/static/script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo">SuperService</div>
+        <!-- Элемент, который будем подменять -->
+        <!-- По умолчанию стоит "Обычный номер" для SEO и органики -->
+        <a href="tel:+74950000000" class="phone" id="header-phone">+7 (495) 000-00-00</a>
+    </header>
+
+    <div class="content">
+        <div class="card">
+            <h1>Купите слона!</h1>
+            <p>Лучшие слоны только у нас. Позвоните сейчас.</p>
+            <p style="color: gray; font-size: 0.9em;">
+                Попробуйте добавить к URL: <b>?yclid=12345test</b> и обновите страницу.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
